@@ -1,7 +1,12 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Welcome to Enclawe 🛡️</h1>
-<p><strong>Enclave + We = A safe space, together.</strong></p>
+<p>
+
+<strong>Enclave + We = A safe space, together.</strong>
+<div>🔐 Privacy is a human right</div>
+
+</p>
 <p>Enclawe is a secure, encrypted, multilingual chat platform designed to protect your right to private communication in an age of mass surveillance.</p>
 <hr>
 <h2>🎯 What is Enclawe?</h2>
