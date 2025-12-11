@@ -3,8 +3,7 @@
 <!--StartFragment--><html><head></head><body><h1>Welcome to Enclawe 🛡️</h1>
 <p>
 
-<strong>Enclave + We = A safe space, together.</strong>
-<div>🔐 Privacy is a human right</div>
+<div><strong>Enclave + We = A safe space, together.<br>🔐 Privacy is a human right</strong></div>
 
 </p>
 <p>Enclawe is a secure, encrypted, multilingual chat platform designed to protect your right to private communication in an age of mass surveillance.</p>
