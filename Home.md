@@ -7,9 +7,9 @@
 
 </p>
 <p>Enclawe is a secure, encrypted, multilingual chat platform designed to protect your right to private communication in an age of mass surveillance.</p>
-<p><strong>🔐 Privacy is a human right</strong></p>
 
 <hr>
+<h3><strong>🔐 Privacy is a human right</strong></h3>
 <h2>🎯 What is Enclawe?</h2>
 <p>Enclawe lets you chat with anyone, anywhere, in any language — with complete privacy:</p>
 <ul>
